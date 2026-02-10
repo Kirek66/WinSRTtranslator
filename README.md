@@ -1,46 +1,27 @@
-============================================================
-       WinSRTtranslator v1.0.2 - INSTRUKCJA OBSŁUGI
-              Autor: Ireneusz Kutrzuba
-============================================================
+# WinSRTtranslator v1.0.2
 
-OPIS PROGRAMU:
-WinSRTtranslator to profesjonalne narzędzie do automatycznego 
-tłumaczenia napisów SRT z języka angielskiego na polski 
-przy użyciu modeli OpenAI (GPT). 
+**WinSRTtranslator** to zaawansowane narzędzie do automatycznego tłumaczenia napisów filmowych (format .SRT) z języka angielskiego na polski, wykorzystujące potężne modele językowe **OpenAI GPT**.
 
-Program został zoptymalizowany pod kątem naturalności języka, 
-poprawnego dobierania płci oraz zachowania kontekstu dialogów.
+Program powstał z myślą o miłośnikach kina, którzy szukają tłumaczeń wysokiej jakości, zachowujących kontekst dialogów, naturalność języka oraz poprawność gramatyczną (m.in. rozpoznawanie płci na podstawie kontekstu).
 
-GŁÓWNE FUNKCJE:
-1. Tłumaczenie seryjne: Przetwarza wszystkie pliki .SRT w folderze.
-2. Funkcja Wznawiania (Resume): Jeśli przerwiesz pracę, program 
-   pamięta postęp i zacznie od momentu przerwania.
-3. Czyszczenie SDH: Opcjonalne usuwanie tekstów piosenek (nutki) 
-   oraz opisów dla niesłyszących (np. [krzyk], [śmiech]).
-4. Bezpieczeństwo: Tłumaczy tylko oryginalne pliki, pomijając te 
-   z dopiskiem "PL".
+## 🚀 Główne funkcje
+- **Inteligentne tłumaczenie**: Wykorzystanie GPT-4o oraz GPT-4o-mini dla zapewnienia płynnych i naturalnych dialogów.
+- **Funkcja Wznawiania (Resume)**: Program zapisuje postęp tłumaczenia. W przypadku przerwania pracy, wznawia ją od ostatniej linii, oszczędzając czas i środki na API.
+- **Czyszczenie napisów (SDH)**: Możliwość automatycznego usuwania tekstów piosenek (nutek) oraz opisów dla niesłyszących (np. `[śmiech]`, `[krzyk]`, `MAN:`).
+- **Przetwarzanie seryjne**: Wskaż folder, a program przetłumaczy wszystkie znajdujące się w nim pliki SRT jeden po drugim.
+- **Bezpieczeństwo**: Program tworzy nowe pliki z dopiskiem `.PL.srt`, nie nadpisując oryginałów.
 
-JAK PRZYGOTOWAĆ KLUCZ API OPENAI:
-Program wymaga Twojego własnego klucza API, aby połączyć się 
-z tłumaczem GPT. 
-1. Zaloguj się na: https://platform.openai.com
-2. Przejdź do sekcji "API Keys" (w menu lub pod ikoną profilu).
-3. Kliknij "Create new secret key".
-4. SKOPIUJ KLUCZ I ZAPISZ GO – zobaczysz go tylko raz!
-5. Wklej klucz w głównym oknie programu WinSRTtranslator.
+## 🛠️ Jak zacząć?
+1. Pobierz gotowy instalator z sekcji [Releases](https://github.com/TWÓJ_LOGIN/WinSRTtranslator/releases).
+2. Zainstaluj program (zalecane uruchamianie jako Administrator, aby program mógł zapisywać ustawienia).
+3. Uzyskaj własny klucz **API OpenAI** na stronie [platform.openai.com](https://platform.openai.com).
+4. Wklej klucz w programie, wybierz folder z napisami i zacznij tłumaczenie!
 
-KOSZTY:
-Korzystanie z modelu GPT-4o-mini jest bardzo tanie. Doładowanie 
-konta kwotą 5$ wystarcza zazwyczaj na przetłumaczenie 
-co najmniej kilkuset pełnometrażowych filmów.
+## 💰 Koszty korzystania
+Program wymaga własnego klucza API OpenAI. Dzięki zastosowaniu modelu `gpt-4o-mini`, koszt tłumaczenia jest bardzo niski – doładowanie konta kwotą 5$ pozwala na przetłumaczenie setek plików z napisami.
 
-URUCHAMIANIE (Wersja Instalacyjna):
-Z uwagi na to, że program musi zapisywać Twoje ustawienia 
-w pliku "settings_win.json", zaleca się uruchamianie go 
-z uprawnieniami Administratora (kliknij prawym przyciskiem myszy 
-na ikonę i wybierz "Uruchom jako administrator").
+## 👨‍💻 Autor
+Program stworzony przez **Ireneusza Kutrzubę**.
 
-KONTAKT I WSPARCIE:
-Program stworzony z myślą o miłośnikach dobrego kina.
-Życzę udanych seansów!
-============================================================
+---
+*Życzę udanych seansów z najlepszymi napisami!*
